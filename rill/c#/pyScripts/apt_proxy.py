@@ -1,12 +1,14 @@
-# proxy: https://proxyscrape.com/free-proxy-list (exported proxy format: ip:port)
+# proxy: https://proxyscrape.com/free-proxy-list
+# (exported proxy format: ip:port)
 
 import os
 import random
 import sys
 
 # Пути к файлам
-PROXY_FILE = "free-proxy-list.txt"
+PROXY_FILE = "proxy-list.txt"
 APT_CONF_FILE = "/etc/apt/apt.conf"
+
 
 def set_apt_proxy():
     # 1. Проверяем наличие файла со списком прокси

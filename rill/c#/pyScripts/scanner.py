@@ -1,11 +1,12 @@
 import socket
 import platform
-import subprocess 
+import subprocess
 import time
+
 
 def get_ips(ips, ports):
     ping_parametr = "-n" if platform.system().lower() == "windows" else "-c"
-    
+
     if len(ips) == 3:
         main_ip = ips[0]
 
@@ -59,14 +60,14 @@ def scan_ports(ports, temp_ip):
                 print(f"{temp_ip}:{ports[0]} OPEN")
                 result.append(ports[0])
             print(f"{temp_ip}:{ports[0]} CLOSE")
-            
+
     return result
 
-def main():
 
+def main():
     diap_ip = input("ip or diaposon(x.x.x. start end): ").split() # 192.168.0.1 / 192.168.0. 0 255
     diap_port = input("port or diaposon(end start): ").split() # 100 / 10 50
-    
+
     if len(diap_port) == 2 or len(diap_port) == 1 and len(diap_ip) == 1 or len(diap_ip) == 3:
         print(diap_ip, diap_port)
         get_ips(diap_ip, diap_port)
