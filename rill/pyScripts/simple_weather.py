@@ -9,10 +9,10 @@ def rabin_karp_search(text, pattern):
 
     for i in range(len(text) - len(pattern) + 1):
         if pattern_hash == window_hash and text[i:i + len(pattern)] == pattern:
-            print(True)
+            # print(True)
             return i
         window_hash = hash(text[i + 1:i + len(pattern) + 1])
-    print(False)
+    # print(False)
     return None
 
 
@@ -47,7 +47,7 @@ while True:
         temperature = data[temperature_index+33:temperature_index+35:1]
         # for a single digit number:
         if not temperature[-1].isdigit():
-            temperature = data[temperature_index+33:temperature_index+34:1] 
+            temperature = data[temperature_index+33:temperature_index+34:1]
 
         # get the sign before the temperature (+/- or if zero then nothing):
         if sign_index:
