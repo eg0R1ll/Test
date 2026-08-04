@@ -47,9 +47,11 @@ block commenting:
 # --------------------------------------------------------------------------
 
 venv python:
-1) python3 -m venv .venv - создаем виртуальное окружение в папке ,venv
-2) source .venv/bin/activate - активируем виртуальное окружение
-3) python3 -m pip install <название_модуля> - скачиваем нужный модуль
+1) py -m venv .venv - создаем виртуальное окружение в папке ,venv
+2) активируем виртуальное окружение
+    lin: source .venv/bin/activate
+    win: .\.venv\Scripts\activate
+3) py -m pip install <название_модуля> - скачиваем нужный модуль
 4) deactivate - выходим из виртуального пространста
 
 
